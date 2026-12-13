@@ -7,7 +7,7 @@
   },
   "server": {
     "ip": "lapatamarketop.aternos.me",
-    "port": 25565,
+    "port": 11927,
     "version": "26.4",
     "try-creative": true
   },
